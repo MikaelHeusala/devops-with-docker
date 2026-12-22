@@ -1,0 +1,2 @@
+docker build -t hello-backend .
+docker run -d -p 8080:8080 --name hello-backend hello-backend
